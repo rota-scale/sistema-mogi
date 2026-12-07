@@ -3,10 +3,10 @@ module github.com/rota-scale/cidade-inteligente-akcit/backend
 go 1.26.0
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.15.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.18.0
 	github.com/coder/websocket v1.8.15
 	github.com/esimov/pigo v1.4.6
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/minio/minio-go/v7 v7.4.1
 	github.com/yuin/gopher-lua v1.1.2
